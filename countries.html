@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Улсууд</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">🌍 Дэлхийн улс орнууд</a>
+      <nav class="nav-links">
+        <a href="index.html">Нүүр</a>
+        <a href="countries.html" class="active">Улсууд</a>
+        <a href="landmarks.html">Дурсгалт газрууд</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-space">
+    <section class="glass page-hero fade-up">
+      <span class="badge">COUNTRIES</span>
+      <h1>30+ улс орны товч танилцуулга</h1>
+      <p>
+        Доорх хэсгээс улсын нэрээр хайж, тивээр ангилан үзэх боломжтой.
+        Улс бүр дээр нийслэл, хэл, мөнгөн тэмдэгт, баярын мэдээлэл багтсан.
+      </p>
+    </section>
+
+    <section class="glass search-panel fade-up delay-1">
+      <div class="search-top">
+        <div class="search-wrap">
+          <input type="text" id="searchInput" placeholder="Улсын нэр эсвэл тивээр хайх..." />
+          <button class="btn primary small-btn-2" onclick="showAllCountries()">Бүгдийг харах</button>
+        </div>
+
+        <div class="result-box">
+          <span>Нийт улс:</span>
+          <strong id="countryCount">0</strong>
+        </div>
+      </div>
+
+      <div class="filter-wrap">
+        <button class="filter-btn active" onclick="filterCountries('all', this)">Бүгд</button>
+        <button class="filter-btn" onclick="filterCountries('Ази', this)">Ази</button>
+        <button class="filter-btn" onclick="filterCountries('Европ', this)">Европ</button>
+        <button class="filter-btn" onclick="filterCountries('Америк', this)">Америк</button>
+        <button class="filter-btn" onclick="filterCountries('Африк', this)">Африк</button>
+        <button class="filter-btn" onclick="filterCountries('Австрали', this)">Австрали</button>
+      </div>
+    </section>
+
+    <section class="country-grid" id="countryGrid">
+      <div class="glass country-card fade-card" data-name="Монгол" data-continent="Ази">
+        <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1000&q=80" alt="Монгол">
+        <div class="country-content">
+          <div class="card-top"><h3>🇲🇳 Монгол</h3><span>Ази</span></div>
+          <p>Нийслэл: Улаанбаатар</p>
+          <p>Хэл: Монгол хэл</p>
+          <p>Мөнгөн тэмдэгт: Төгрөг</p>
+          <p>Баяр: Наадам</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Япон" data-continent="Ази">
+        <img src="https://images.unsplash.com/photo-1492571350019-22de08371fd3?auto=format&fit=crop&w=1000&q=80" alt="Япон">
+        <div class="country-content">
+          <div class="card-top"><h3>🇯🇵 Япон</h3><span>Ази</span></div>
+          <p>Нийслэл: Токио</p>
+          <p>Хэл: Япон хэл</p>
+          <p>Мөнгөн тэмдэгт: Иен</p>
+          <p>Баяр: Шинэ жил</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="БНСУ" data-continent="Ази">
+        <img src="https://images.unsplash.com/photo-1538485399081-7c897e2c6c31?auto=format&fit=crop&w=1000&q=80" alt="БНСУ">
+        <div class="country-content">
+          <div class="card-top"><h3>🇰🇷 БНСУ</h3><span>Ази</span></div>
+          <p>Нийслэл: Сөүл</p>
+          <p>Хэл: Солонгос хэл</p>
+          <p>Мөнгөн тэмдэгт: Вон</p>
+          <p>Баяр: Чусок</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Хятад" data-continent="Ази">
+        <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1000&q=80" alt="Хятад">
+        <div class="country-content">
+          <div class="card-top"><h3>🇨🇳 Хятад</h3><span>Ази</span></div>
+          <p>Нийслэл: Бээжин</p>
+          <p>Хэл: Хятад хэл</p>
+          <p>Мөнгөн тэмдэгт: Юань</p>
+          <p>Баяр: Хаврын баяр</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Энэтхэг" data-continent="Ази">
+        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1000&q=80" alt="Энэтхэг">
+        <div class="country-content">
+          <div class="card-top"><h3>🇮🇳 Энэтхэг</h3><span>Ази</span></div>
+          <p>Нийслэл: Шинэ Дели</p>
+          <p>Хэл: Хинди, Англи</p>
+          <p>Мөнгөн тэмдэгт: Рупи</p>
+          <p>Баяр: Дивали</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Тайланд" data-continent="Ази">
+        <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1000&q=80" alt="Тайланд">
+        <div class="country-content">
+          <div class="card-top"><h3>🇹🇭 Тайланд</h3><span>Ази</span></div>
+          <p>Нийслэл: Бангкок</p>
+          <p>Хэл: Тай хэл</p>
+          <p>Мөнгөн тэмдэгт: Бат</p>
+          <p>Баяр: Сонгкран</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Сингапур" data-continent="Ази">
+        <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1000&q=80" alt="Сингапур">
+        <div class="country-content">
+          <div class="card-top"><h3>🇸🇬 Сингапур</h3><span>Ази</span></div>
+          <p>Нийслэл: Сингапур</p>
+          <p>Хэл: Англи, Малай</p>
+          <p>Мөнгөн тэмдэгт: Сингапур доллар</p>
+          <p>Баяр: Үндэсний өдөр</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="АНЭУ" data-continent="Ази">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=80" alt="АНЭУ">
+        <div class="country-content">
+          <div class="card-top"><h3>🇦🇪 АНЭУ</h3><span>Ази</span></div>
+          <p>Нийслэл: Абу Даби</p>
+          <p>Хэл: Араб хэл</p>
+          <p>Мөнгөн тэмдэгт: Дирхам</p>
+          <p>Баяр: Үндэсний өдөр</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Франц" data-continent="Европ">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=80" alt="Франц">
+        <div class="country-content">
+          <div class="card-top"><h3>🇫🇷 Франц</h3><span>Европ</span></div>
+          <p>Нийслэл: Парис</p>
+          <p>Хэл: Франц хэл</p>
+          <p>Мөнгөн тэмдэгт: Евро</p>
+          <p>Баяр: Бастилийн өдөр</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Итали" data-continent="Европ">
+        <img src="https://images.unsplash.com/photo-1529260830199-42c24126f198?auto=format&fit=crop&w=1000&q=80" alt="Итали">
+        <div class="country-content">
+          <div class="card-top"><h3>🇮🇹 Итали</h3><span>Европ</span></div>
+          <p>Нийслэл: Ром</p>
+          <p>Хэл: Итали хэл</p>
+          <p>Мөнгөн тэмдэгт: Евро</p>
+          <p>Баяр: Бүгд Найрамдах улсын өдөр</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Герман" data-continent="Европ">
+        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1000&q=80" alt="Герман">
+        <div class="country-content">
+          <div class="card-top"><h3>🇩🇪 Герман</h3><span>Европ</span></div>
+          <p>Нийслэл: Берлин</p>
+          <p>Хэл: Герман хэл</p>
+          <p>Мөнгөн тэмдэгт: Евро</p>
+          <p>Баяр: Unity Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Испани" data-continent="Европ">
+        <img src="https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=1000&q=80" alt="Испани">
+        <div class="country-content">
+          <div class="card-top"><h3>🇪🇸 Испани</h3><span>Европ</span></div>
+          <p>Нийслэл: Мадрид</p>
+          <p>Хэл: Испани хэл</p>
+          <p>Мөнгөн тэмдэгт: Евро</p>
+          <p>Баяр: La Tomatina</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Их Британи" data-continent="Европ">
+        <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1000&q=80" alt="Их Британи">
+        <div class="country-content">
+          <div class="card-top"><h3>🇬🇧 Их Британи</h3><span>Европ</span></div>
+          <p>Нийслэл: Лондон</p>
+          <p>Хэл: Англи хэл</p>
+          <p>Мөнгөн тэмдэгт: Фунт стерлинг</p>
+          <p>Баяр: Boxing Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Турк" data-continent="Европ">
+        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=1000&q=80" alt="Турк">
+        <div class="country-content">
+          <div class="card-top"><h3>🇹🇷 Турк</h3><span>Европ</span></div>
+          <p>Нийслэл: Анкара</p>
+          <p>Хэл: Турк хэл</p>
+          <p>Мөнгөн тэмдэгт: Лира</p>
+          <p>Баяр: Republic Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Швейцар" data-continent="Европ">
+        <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1000&q=80" alt="Швейцар">
+        <div class="country-content">
+          <div class="card-top"><h3>🇨🇭 Швейцар</h3><span>Европ</span></div>
+          <p>Нийслэл: Берн</p>
+          <p>Хэл: Герман, Франц</p>
+          <p>Мөнгөн тэмдэгт: Швейцар франк</p>
+          <p>Баяр: National Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Нидерланд" data-continent="Европ">
+        <img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=1000&q=80" alt="Нидерланд">
+        <div class="country-content">
+          <div class="card-top"><h3>🇳🇱 Нидерланд</h3><span>Европ</span></div>
+          <p>Нийслэл: Амстердам</p>
+          <p>Хэл: Нидерланд хэл</p>
+          <p>Мөнгөн тэмдэгт: Евро</p>
+          <p>Баяр: King's Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Грек" data-continent="Европ">
+        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1000&q=80" alt="Грек">
+        <div class="country-content">
+          <div class="card-top"><h3>🇬🇷 Грек</h3><span>Европ</span></div>
+          <p>Нийслэл: Афин</p>
+          <p>Хэл: Грек хэл</p>
+          <p>Мөнгөн тэмдэгт: Евро</p>
+          <p>Баяр: Independence Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="АНУ" data-continent="Америк">
+        <img src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=1000&q=80" alt="АНУ">
+        <div class="country-content">
+          <div class="card-top"><h3>🇺🇸 АНУ</h3><span>Америк</span></div>
+          <p>Нийслэл: Вашингтон</p>
+          <p>Хэл: Англи хэл</p>
+          <p>Мөнгөн тэмдэгт: Ам.доллар</p>
+          <p>Баяр: Independence Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Канад" data-continent="Америк">
+        <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1000&q=80" alt="Канад">
+        <div class="country-content">
+          <div class="card-top"><h3>🇨🇦 Канад</h3><span>Америк</span></div>
+          <p>Нийслэл: Оттава</p>
+          <p>Хэл: Англи, Франц</p>
+          <p>Мөнгөн тэмдэгт: Канад доллар</p>
+          <p>Баяр: Canada Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Мексик" data-continent="Америк">
+        <img src="https://images.unsplash.com/photo-1512813382947-4d3f7c1bd7b4?auto=format&fit=crop&w=1000&q=80" alt="Мексик">
+        <div class="country-content">
+          <div class="card-top"><h3>🇲🇽 Мексик</h3><span>Америк</span></div>
+          <p>Нийслэл: Мехико</p>
+          <p>Хэл: Испани хэл</p>
+          <p>Мөнгөн тэмдэгт: Песо</p>
+          <p>Баяр: Day of the Dead</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Бразил" data-continent="Америк">
+        <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1000&q=80" alt="Бразил">
+        <div class="country-content">
+          <div class="card-top"><h3>🇧🇷 Бразил</h3><span>Америк</span></div>
+          <p>Нийслэл: Бразилиа</p>
+          <p>Хэл: Португал хэл</p>
+          <p>Мөнгөн тэмдэгт: Реал</p>
+          <p>Баяр: Карнавал</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Аргентин" data-continent="Америк">
+        <img src="https://images.unsplash.com/photo-1589909202802-8f4aadce1849?auto=format&fit=crop&w=1000&q=80" alt="Аргентин">
+        <div class="country-content">
+          <div class="card-top"><h3>🇦🇷 Аргентин</h3><span>Америк</span></div>
+          <p>Нийслэл: Буэнос-Айрес</p>
+          <p>Хэл: Испани хэл</p>
+          <p>Мөнгөн тэмдэгт: Песо</p>
+          <p>Баяр: May Revolution Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Чили" data-continent="Америк">
+        <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=80" alt="Чили">
+        <div class="country-content">
+          <div class="card-top"><h3>🇨🇱 Чили</h3><span>Америк</span></div>
+          <p>Нийслэл: Сантьяго</p>
+          <p>Хэл: Испани хэл</p>
+          <p>Мөнгөн тэмдэгт: Чили песо</p>
+          <p>Баяр: National Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Перу" data-continent="Америк">
+        <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1000&q=80" alt="Перу">
+        <div class="country-content">
+          <div class="card-top"><h3>🇵🇪 Перу</h3><span>Америк</span></div>
+          <p>Нийслэл: Лима</p>
+          <p>Хэл: Испани хэл</p>
+          <p>Мөнгөн тэмдэгт: Сол</p>
+          <p>Баяр: Inti Raymi</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Египет" data-continent="Африк">
+        <img src="https://images.unsplash.com/photo-1539768942893-daf53e448371?auto=format&fit=crop&w=1000&q=80" alt="Египет">
+        <div class="country-content">
+          <div class="card-top"><h3>🇪🇬 Египет</h3><span>Африк</span></div>
+          <p>Нийслэл: Каир</p>
+          <p>Хэл: Араб хэл</p>
+          <p>Мөнгөн тэмдэгт: Египет фунт</p>
+          <p>Баяр: Sham El-Nessim</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Өмнөд Африк" data-continent="Африк">
+        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1000&q=80" alt="Өмнөд Африк">
+        <div class="country-content">
+          <div class="card-top"><h3>🇿🇦 Өмнөд Африк</h3><span>Африк</span></div>
+          <p>Нийслэл: Преториа</p>
+          <p>Хэл: Англи хэл зэрэг</p>
+          <p>Мөнгөн тэмдэгт: Ранд</p>
+          <p>Баяр: Freedom Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Марокко" data-continent="Африк">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1000&q=80" alt="Марокко">
+        <div class="country-content">
+          <div class="card-top"><h3>🇲🇦 Марокко</h3><span>Африк</span></div>
+          <p>Нийслэл: Рабат</p>
+          <p>Хэл: Араб, Бербер</p>
+          <p>Мөнгөн тэмдэгт: Дирхам</p>
+          <p>Баяр: Throne Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Кени" data-continent="Африк">
+        <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=80" alt="Кени">
+        <div class="country-content">
+          <div class="card-top"><h3>🇰🇪 Кени</h3><span>Африк</span></div>
+          <p>Нийслэл: Найроби</p>
+          <p>Хэл: Суахили, Англи</p>
+          <p>Мөнгөн тэмдэгт: Шиллинг</p>
+          <p>Баяр: Jamhuri Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Танзани" data-continent="Африк">
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=80" alt="Танзани">
+        <div class="country-content">
+          <div class="card-top"><h3>🇹🇿 Танзани</h3><span>Африк</span></div>
+          <p>Нийслэл: Додома</p>
+          <p>Хэл: Суахили, Англи</p>
+          <p>Мөнгөн тэмдэгт: Танзани шиллинг</p>
+          <p>Баяр: Union Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Нигери" data-continent="Африк">
+        <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?auto=format&fit=crop&w=1000&q=80" alt="Нигери">
+        <div class="country-content">
+          <div class="card-top"><h3>🇳🇬 Нигери</h3><span>Африк</span></div>
+          <p>Нийслэл: Абуджа</p>
+          <p>Хэл: Англи хэл</p>
+          <p>Мөнгөн тэмдэгт: Найра</p>
+          <p>Баяр: Independence Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Австрали" data-continent="Австрали">
+        <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&w=1000&q=80" alt="Австрали">
+        <div class="country-content">
+          <div class="card-top"><h3>🇦🇺 Австрали</h3><span>Австрали</span></div>
+          <p>Нийслэл: Канберра</p>
+          <p>Хэл: Англи хэл</p>
+          <p>Мөнгөн тэмдэгт: Австрали доллар</p>
+          <p>Баяр: Australia Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Шинэ Зеланд" data-continent="Австрали">
+        <img src="https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=1000&q=80" alt="Шинэ Зеланд">
+        <div class="country-content">
+          <div class="card-top"><h3>🇳🇿 Шинэ Зеланд</h3><span>Австрали</span></div>
+          <p>Нийслэл: Веллингтон</p>
+          <p>Хэл: Англи хэл</p>
+          <p>Мөнгөн тэмдэгт: NZ доллар</p>
+          <p>Баяр: Waitangi Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Фижи" data-continent="Австрали">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80" alt="Фижи">
+        <div class="country-content">
+          <div class="card-top"><h3>🇫🇯 Фижи</h3><span>Австрали</span></div>
+          <p>Нийслэл: Сува</p>
+          <p>Хэл: Англи, Фижи</p>
+          <p>Мөнгөн тэмдэгт: Фижи доллар</p>
+          <p>Баяр: Fiji Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+
+      <div class="glass country-card fade-card" data-name="Папуа Шинэ Гвиней" data-continent="Австрали">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=80" alt="Папуа Шинэ Гвиней">
+        <div class="country-content">
+          <div class="card-top"><h3>🇵🇬 Папуа Шинэ Гвиней</h3><span>Австрали</span></div>
+          <p>Нийслэл: Порт Морсби</p>
+          <p>Хэл: Англи, Tok Pisin</p>
+          <p>Мөнгөн тэмдэгт: Кина</p>
+          <p>Баяр: Independence Day</p>
+          <a href="landmarks.html" class="btn secondary card-btn">Газар үзэх</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Улсуудын мэдээллийн page</p>
+      <p>30+ countries • Search • Animation</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
